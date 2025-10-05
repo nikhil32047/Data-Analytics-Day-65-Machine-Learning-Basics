@@ -1,0 +1,56 @@
+Machine Learning Essentials for Data Analysts
+
+🔹 Lesson 1: Introduction to Machine Learning (ML)
+===================================================
+Summary:
+Machine Learning (ML) helps systems learn from data automatically without explicit programming.
+Types: Supervised, Unsupervised, Reinforcement
+Analysts use ML to find hidden patterns and make predictions.
+
+Example:
+Predicting customer churn using past purchase and activity data.
+
+
+🔹 Lesson 2: Data Preprocessing for ML
+=========================================
+Summary:
+Before feeding data into ML models, it must be cleaned and prepared.
+Handle missing values (fillna(), dropna())
+Encode categorical data (LabelEncoder, OneHotEncoder)
+Scale numerical data (StandardScaler, MinMaxScaler)
+
+Example:
+In a salary prediction dataset, encode job titles and scale experience values for better accuracy.
+
+
+🔹 Lesson 3: Building a Simple Regression Model
+===================================================
+Summary:
+Regression predicts continuous values (e.g., price, revenue).
+Train-Test Split
+Fit Linear Regression
+Evaluate with RMSE & R²
+
+Example:
+Predicting house prices using features like area, location, and bedrooms.
+
+
+🔹 Lesson 4: Classification Models for Business
+===================================================
+Summary:
+Classification predicts discrete outcomes (e.g., Yes/No).
+Logistic Regression
+Decision Trees
+Random Forest
+
+Example:
+A bank classifies loan applications as “Approved” or “Rejected” based on customer features.
+
+
+🔹 Lesson 5: Case Study – Customer Churn Prediction
+===================================================
+Summary:
+A telecom company uses ML to identify customers likely to leave.
+Preprocess data → Build classifier → Evaluate model accuracy.
+Outcome: Retention improved by 22% after proactive engagement.
+
